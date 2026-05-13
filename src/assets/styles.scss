@@ -1,0 +1,264 @@
+/**
+ * SAKAI LAYOUT STYLES - PROFESSIONAL RECONSTRUCTION
+ */
+
+ :root {
+    --primary-color: #10b981;
+    --primary-color-text: #ffffff;
+    --surface-ground: #f8f9fa;
+    --surface-section: #ffffff;
+    --surface-card: #ffffff;
+    --surface-border: #dfe7ef;
+    --text-color: #495057;
+    --text-color-secondary: #6c757d;
+    --font-family: 'Inter', 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    background-color: var(--surface-ground);
+    color: var(--text-color);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Layout Wrapper */
+.layout-wrapper {
+    min-height: 100vh;
+}
+
+/* Topbar */
+.layout-topbar {
+    position: fixed;
+    height: 5rem;
+    z-index: 997;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0 2rem;
+    background-color: var(--surface-card);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 5px rgba(0,0,0,.02), 0 0 2px rgba(0,0,0,.05), 0 1px 4px rgba(0,0,0,.08);
+}
+
+.layout-topbar-logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.layout-topbar-logo {
+    display: flex;
+    align-items: center;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 1rem;
+}
+
+.layout-topbar-logo svg {
+    height: 2.5rem;
+    margin-right: .5rem;
+}
+
+.layout-menu-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-color-secondary);
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.layout-menu-button:hover {
+    background-color: var(--surface-ground);
+}
+
+.layout-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.layout-config-menu {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.layout-topbar-menu-content {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.layout-topbar-action {
+    background: none;
+    border: none;
+    color: var(--text-color-secondary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0.5rem;
+    min-width: 3rem;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+    text-decoration: none;
+}
+
+.layout-topbar-action i {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.layout-topbar-action span {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.layout-topbar-action:hover {
+    background-color: var(--surface-ground);
+    color: var(--text-color);
+}
+
+/* Sidebar */
+.layout-sidebar {
+    position: fixed;
+    width: 280px;
+    height: calc(100vh - 2rem);
+    z-index: 999;
+    overflow-y: auto;
+    top: 1rem;
+    left: 1rem;
+    background-color: var(--surface-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 5px rgba(0,0,0,.02), 0 0 2px rgba(0,0,0,.05), 0 1px 4px rgba(0,0,0,.08);
+}
+
+/* Main Container */
+.layout-main-container {
+    padding: 7rem 2rem 2rem 2rem;
+    margin-left: 300px; /* sidebar width + gap */
+}
+
+/* Menu Styling */
+.layout-menu {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.layout-menu .layout-menuitem-root-text {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--text-color-secondary);
+    margin: 1.5rem 0 0.5rem 0;
+    letter-spacing: 0.05rem;
+}
+
+.layout-menu ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.layout-menu li a {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    color: var(--text-color);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    margin-bottom: 0.25rem;
+}
+
+.layout-menu li a:hover {
+    background-color: var(--surface-ground);
+}
+
+.layout-menu li a i {
+    font-size: 1.1rem;
+    margin-right: 0.75rem;
+    color: var(--text-color-secondary);
+}
+
+.layout-menu li a.active-route {
+    font-weight: 700;
+    color: var(--primary-color);
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.layout-menu li a.active-route i {
+    color: var(--primary-color);
+}
+
+/* Cards */
+.card {
+    background: var(--surface-card);
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03), 0 0 2px rgba(0,0,0,0.06), 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.card h5 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 1.5rem 0;
+}
+
+/* PrimeVue Components - Emerald Theme */
+.p-button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.p-inputtext {
+    border-radius: 8px;
+}
+
+.p-datatable .p-datatable-header {
+    background: transparent;
+    border: none;
+    padding: 0 0 1rem 0;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+    background-color: var(--surface-ground);
+    padding: 1rem;
+    font-weight: 700;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+    padding: 1rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 991px) {
+    .layout-sidebar {
+        transform: translateX(-110%);
+        transition: transform 0.3s;
+    }
+    .layout-main-container {
+        margin-left: 0;
+    }
+}
+

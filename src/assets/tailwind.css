@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+@config "../../tailwind.config.js";
+
+@theme {
+    --primary-color: #10b981;
+}
+
+@layer base {
+    img, svg {
+        display: inline-block;
+    }
+}
